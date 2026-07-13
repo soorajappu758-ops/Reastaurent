@@ -1,0 +1,244 @@
+{
+  "restaurant": [
+    {
+      "id": 1,
+      "name": "Spice Garden Restaurant",
+      "location": "Kochi, Kerala",
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5",
+      "description": "Premium Indian restaurant with delicious dishes.",
+      "menu": [
+        {
+          "id": 101,
+          "name": "Chicken Biryani",
+          "category": "Biryani",
+          "price": 250,
+          "image": "https://images.unsplash.com/photo-1563379091339-03246963d51a",
+          "rating": 4.9
+        }
+      ]
+    },
+
+    {
+      "id": 2,
+      "name": "Burger Hub",
+      "location": "Bangalore",
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd",
+      "description": "Fast food restaurant with tasty burgers.",
+      "menu": [
+        {
+          "id": 201,
+          "name": "Chicken Burger",
+          "category": "Burger",
+          "price": 180,
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd",
+          "rating": 4.6
+        }
+      ]
+    },
+
+    {
+      "id": 3,
+      "name": "Ocean Breeze Cafe",
+      "location": "Goa",
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1552566626-52f8b828add9",
+      "description": "Beach side cafe with refreshing dishes.",
+      "menu": [
+        {
+          "id": 301,
+          "name": "Seafood Platter",
+          "category": "Seafood",
+          "price": 450,
+          "image": "https://images.unsplash.com/photo-1544148103-0773bf10d330",
+          "rating": 4.8
+        }
+      ]
+    },
+
+    {
+      "id": 4,
+      "name": "Royal Dine",
+      "location": "Chennai",
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1551218808-94e220e084d2",
+      "description": "Luxury dining experience.",
+      "menu": [
+        {
+          "id": 401,
+          "name": "Royal Thali",
+          "category": "Indian",
+          "price": 300,
+          "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d",
+          "rating": 4.7
+        }
+      ]
+    },
+
+    {
+      "id": 5,
+      "name": "Pizza Point",
+      "location": "Mumbai",
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591",
+      "description": "Italian pizza restaurant.",
+      "menu": [
+        {
+          "id": 501,
+          "name": "Cheese Pizza",
+          "category": "Pizza",
+          "price": 280,
+          "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591",
+          "rating": 4.5
+        }
+      ]
+    },
+
+    {
+      "id": 6,
+      "name": "Green Leaf",
+      "location": "Thrissur Kerala",
+      "rating": 4.3,
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554",
+      "description": "Healthy vegetarian restaurant.",
+      "menu": [
+        {
+          "id": 601,
+          "name": "Veg Meals",
+          "category": "Vegetarian",
+          "price": 150,
+          "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950",
+          "rating": 4.4
+        }
+      ]
+    },
+
+    {
+      "id": 7,
+      "name": "Cafe Coffee Street",
+      "location": "Delhi",
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24",
+      "description": "Coffee and snacks cafe.",
+      "menu": [
+        {
+          "id": 701,
+          "name": "Cold Coffee",
+          "category": "Drinks",
+          "price": 120,
+          "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735",
+          "rating": 4.7
+        }
+      ]
+    },
+
+    {
+      "id": 8,
+      "name": "Dragon Wok",
+      "location": "Hyderabad",
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19",
+      "description": "Chinese special dishes.",
+      "menu": [
+        {
+          "id": 801,
+          "name": "Noodles",
+          "category": "Chinese",
+          "price": 200,
+          "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246",
+          "rating": 4.6
+        }
+      ]
+    },
+
+    {
+      "id": 9,
+      "name": "Sweet Palace",
+      "location": "Kozhikode",
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587",
+      "description": "Dessert and bakery shop.",
+      "menu": [
+        {
+          "id": 901,
+          "name": "Chocolate Cake",
+          "category": "Dessert",
+          "price": 180,
+          "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587",
+          "rating": 4.8
+        }
+      ]
+    },
+
+    {
+      "id": 10,
+      "name": "Tasty Corner",
+      "location": "Calicut",
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de",
+      "description": "Family restaurant.",
+      "menu": []
+    },
+
+    {
+      "id": 11,
+      "name": "BBQ Nation",
+      "location": "Pune",
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd",
+      "description": "BBQ and grilled foods.",
+      "menu": []
+    },
+
+    {
+      "id": 12,
+      "name": "Food Junction",
+      "location": "Mysore",
+      "rating": 4.3,
+      "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5",
+      "description": "Multi cuisine restaurant.",
+      "menu": []
+    },
+
+    {
+      "id": 13,
+      "name": "Urban Kitchen",
+      "location": "Kochi",
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1552566626-52f8b828add9",
+      "description": "Modern food kitchen.",
+      "menu": []
+    },
+
+    {
+      "id": 14,
+      "name": "Taste Town",
+      "location": "Bangalore",
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1552566626-52f8b828add9",
+      "description": "Popular city restaurant.",
+      "menu": []
+    },
+
+    {
+      "id": 15,
+      "name": "Spicy Route",
+      "location": "Kannur",
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092",
+      "description": "Spicy traditional foods.",
+      "menu": []
+    },
+
+    {
+      "id": 16,
+      "name": "The Food Factory",
+      "location": "Ernakulam",
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de",
+      "description": "Premium dining restaurant.",
+      "menu": []
+    }
+  ]
+}
